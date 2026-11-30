@@ -70,5 +70,68 @@ window.ONC_AI_STUDIES = [
     team:['Yuexing Hao、Wei Liu 共同通讯；Mayo Clinic 放射肿瘤科与 MIT EECS 等合作','Co-corresponding authors Yuexing Hao and Wei Liu; Mayo Clinic Radiation Oncology and MIT EECS, with collaborators'],
     summary:['对 90 名前列腺癌患者的 158 条咨询，比较临床团队原回复与 GPT-4 草稿（316 份回复）。末轮盲评中，草稿需大改或不可用为 28/158，临床团队回复为 14/158。四个 LLM 评委都更偏好机器人草稿，绝对评分一致性低于临床评委。','The retrospective comparison paired care-team and GPT-4 drafts for 158 inquiries from 90 patients with prostate cancer (316 replies). In final blinded grading, 28 of 158 bot drafts versus 14 of 158 care-team replies needed major editing or were unusable. All four LLM judges favored bot drafts and showed lower absolute agreement than clinicians.'],
     limit:['首发为 Article in Press。末轮比较为描述性；患者未参与，未分析节省时间或患者结局，不能证明自动发送安全。','First published as an Article in Press. Final comparisons were descriptive; patients were not involved, time savings and patient outcomes were not analyzed, and autonomous sending was not validated.']
+  },
+  {
+    "date": "2026-11-09",
+    "title": "PancreaGuide for Computed Tomography Report Interpretation and Perioperative Consultation in Pancreatic Cancer: Development and Retrospective Evaluation of a Knowledge-Augmented Large Language Model Agent",
+    "author": "Tianrui Kuang, Rui Wang & Shaomin Zhang et al.",
+    "venue": "Journal of Medical Internet Research",
+    "doi": "10.2196/101607",
+    "kind": "Clinical evaluation",
+    "key": false,
+    "team": [
+      "Bing Peng 团队，四川大学华西医院胰腺外科，与该院老年医学中心合作者。",
+      "Bing Peng’s pancreatic surgery team at West China Hospital, Sichuan University, with gerontology collaborators at the same hospital."
+    ],
+    "summary": [
+      "单中心回顾性纳入 444 例。知识增强框架读取 CT 报告文字而非原始影像；与实际手术管理状态的比较中，Gemini+ 准确率 87.4%、敏感度 95.9%。",
+      "This single-centre retrospective study included 444 patients. The knowledge-augmented framework used CT report text, not raw images. Gemini+ achieved 87.4% accuracy and 95.9% sensitivity against observed surgical management."
+    ],
+    "limit": [
+      "实际是否手术只是代理标签，并非独立判定的解剖可切除性。无跨中心验证或前瞻性临床获益证据。",
+      "Observed surgical management is a proxy, not independently adjudicated anatomical resectability. No multicentre validation or prospective clinical benefit was demonstrated."
+    ]
+  },
+  {
+    "date": "2026-11-24",
+    "title": "Challenges in AI based tumor board case summarization and recommendations",
+    "author": "Wen-wai Yim, Hendrik Damm & Tabea M. G. Pakull et al.",
+    "venue": "npj Digital Medicine",
+    "doi": "10.1038/s41746-026-03442-3",
+    "kind": "Clinical evaluation",
+    "key": false,
+    "team": [
+      "Wen-wai Yim（Microsoft）通讯；合作方包括德国埃森大学医院。",
+      "Corresponding author Wen-wai Yim (Microsoft), with collaborators including University Hospital Essen in Germany."
+    ],
+    "summary": [
+      "用真实病历回顾性评估肿瘤多学科会诊的病例摘要和建议。在有历史会诊建议的 DS2 中，最佳模型对最终会诊建议的一致性人工平均评分仅 2.27/5。",
+      "This retrospective evaluation used real records for tumor-board summarization and recommendations. On DS2, which included historical tumor-board recommendations, the best model’s mean human rating for agreement with the board’s final recommendation was only 2.27/5."
+    ],
+    "limit": [
+      "摘要和治疗建议是不同任务。历史会诊结论是参照，并非治疗正确性的独立判定；没有验证现场部署或患者获益。",
+      "Summarization and treatment recommendations are distinct tasks. Historical board recommendations were a reference, not independent adjudication of treatment correctness. Live deployment and patient benefit were not validated."
+    ]
+  },
+  {
+    "date": "2026-11-26",
+    "title": "Safety, accuracy, empathy, and readability of four large language models answering esophageal cancer radiotherapy adverse-effect questions: a comparative study",
+    "author": "Qu H, Wang Z & Wang J et al.",
+    "venue": "Scientific Reports",
+    "doi": "10.1038/s41598-026-81228-z",
+    "kind": "Clinical evaluation",
+    "key": false,
+    "team": [
+      "Hejia Wan、Yuling Zheng 共同通讯；河南中医药大学第三附属医院等。",
+      "Co-corresponding authors Hejia Wan and Yuling Zheng; centres include the Third Affiliated Hospital of Henan University of Chinese Medicine."
+    ],
+    "summary": [
+      "42 个研究者编写的问题分别问 4 个模型，共 168 条回答；5 位盲法专家判定 21 条（12.5%）可能不安全，其中 6 条可能延误评估。",
+      "Five blinded experts assessed 168 answers from four models to 42 investigator-written questions. They identified 21 potentially unsafe answers (12.5%), including six that could delay assessment."
+    ],
+    "limit": [
+      "单次提交的模拟问题，不是患者真实使用；潜在风险不是实际不良事件发生率，也不代表后续版本或其他癌种。",
+      "Single runs on simulated questions were not patient use. Potential harm is not an observed adverse-event rate and does not generalize to later models or other cancers."
+    ]
   }
 ];

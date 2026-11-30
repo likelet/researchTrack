@@ -49,3 +49,10 @@ Object.assign(window.ATLAS_EN, {
     "limit": "Patient-level evaluation within one cohort. CPTAC was separate from pretraining, not an independent multicenter downstream validation. TP53 mutation is not p53 IHC."
   }
 });
+window.ATLAS_EN.p27 = {
+  "team": "Co-corresponding authors Huanwen Wu and Xicheng Wang, Peking Union Medical College Hospital, with collaborators at Tsinghua University and elsewhere.",
+  "metric": "Zero-shot TCGA ROC-AUC 0.7421",
+  "n": "481 internal PUMCH cases; 324 independent external TCGA cases (66 amplified).",
+  "find": "H&E whole-slide imaging predicted ERBB2 amplification. Internal out-of-fold ROC-AUC was 0.8437; zero-shot external TCGA ROC-AUC was 0.7421 (95% CI 0.6812–0.8030). Labels came from clinical NGS internally and segment-derived copy estimates in TCGA.",
+  "limit": "Internal format was highly confounded with label: 25/25 SVS slides tested amplified and 0/227 KFB slides did. The selected external sample does not establish routine triage thresholds or replacement of IHC, ISH or molecular testing."
+};

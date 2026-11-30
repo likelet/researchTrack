@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1141" viewBox="0 0 1480 1141" role="img" aria-labelledby="title desc" xml:lang="en">
-<title id="title">Colorectal cancer radiogenomics</title><desc id="desc">25 studies · First online publication · Click a card for its DOI</desc><rect width="1480" height="1141" rx="24" fill="#f2f7fa"/><g font-family="Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1234" viewBox="0 0 1480 1234" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Colorectal cancer radiogenomics</title><desc id="desc">26 studies · First online publication · Click a card for its DOI</desc><rect width="1480" height="1234" rx="24" fill="#f2f7fa"/><g font-family="Arial, sans-serif">
 <text x="28" y="48" font-size="32" fill="#1a3245" font-weight="700">Colorectal cancer radiogenomics</text>
-<text x="28" y="80" font-size="16" fill="#1a3245" font-weight="500">25 studies · First online publication · Click a card for its DOI</text>
+<text x="28" y="80" font-size="16" fill="#1a3245" font-weight="500">26 studies · First online publication · Click a card for its DOI</text>
 <text x="26" y="120" font-size="20" fill="#315970" font-weight="700">2019–2021</text>
 <a href="https://doi.org/10.1038/s41591-019-0462-y" target="_blank" aria-label="Kather et al. · 10.1038/s41591-019-0462-y"><title>Kather et al. · Nature Medicine · 10.1038/s41591-019-0462-y</title><rect x="26" y="134" width="222" height="80" rx="10" fill="#fff" stroke="#d3e2eb"/><rect x="26" y="139" width="4" height="70" rx="2" fill="#1d7868"/>
 <text x="39" y="156" font-size="13" fill="#1d7868" font-weight="700">H&amp;E · MSI / dMMR</text>
@@ -133,5 +133,10 @@
 <text x="1229" y="1019" font-size="16" fill="#1a3245" font-weight="700">Anurag Vaidya et al.</text>
 <text x="1229" y="1039" font-size="12" fill="#456175" font-weight="500">Nature Cancer</text>
 </a>
-<text x="28" y="1116" font-size="15" fill="#38556a" font-weight="500">Imaging estimates do not replace molecular assays. Full details and filters are in the interactive atlas.</text>
+<a href="https://doi.org/10.1186/s12967-026-09238-z" target="_blank" aria-label="Yaxuan Miao, Xiaoding Liu &amp; Ruizhe Shi et al. · 10.1186/s12967-026-09238-z"><title>Yaxuan Miao, Xiaoding Liu &amp; Ruizhe Shi et al. · Journal of Translational Medicine · 10.1186/s12967-026-09238-z</title><rect x="1216" y="1064" width="222" height="80" rx="10" fill="#fff" stroke="#d3e2eb"/><rect x="1216" y="1069" width="4" height="70" rx="2" fill="#1d7868"/>
+<text x="1229" y="1086" font-size="13" fill="#1d7868" font-weight="700">H&amp;E · HER2</text>
+<text x="1229" y="1112" font-size="16" fill="#1a3245" font-weight="700">Yaxuan Miao et al.</text>
+<text x="1229" y="1132" font-size="12" fill="#456175" font-weight="500">Journal of Translational Medi…</text>
+</a>
+<text x="28" y="1209" font-size="15" fill="#38556a" font-weight="500">Imaging estimates do not replace molecular assays. Full details and filters are in the interactive atlas.</text>
 </g></svg>

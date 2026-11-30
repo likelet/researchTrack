@@ -1046,3 +1046,33 @@ window.gastricImmuneEnglish={
     }
   }
 };
+window.gastricImmuneEnglish.papers[34] = {
+  "group": "Lu Zhang (corresponding author), Gastric Cancer Center, First Affiliated Hospital of Nanjing Medical University / Institute for Gastric Cancer Research, Nanjing Medical University",
+  "short": "TGM2–CD31 association in human tissue; proangiogenic myeloid mechanism in models",
+  "design": "Online 21 November 2026. The gastric tissue microarray contained 97 tumor specimens, 76 analyzed in Fig. 1. Single-cell RNA sequencing included 29,934 cells from nine mouse subcutaneous tumors, not patients.",
+  "findings": [
+    "Higher TGM2 was associated with greater CD31-positive vascular staining in human gastric tumors.",
+    "In mouse and in vitro models, tumor-derived TGM2 acted through PKM2/STAT1/CCL2 to increase VEGFA-positive M2d-like macrophages and promote angiogenesis."
+  ],
+  "limits": "The human evidence is a tissue association. Single-cell definitions, perturbation and drug response were principally model-derived. No independent clinical validation of this myeloid state or treatment prediction, or paired longitudinal human sampling.",
+  "cells": [
+    [
+      "Myeloid",
+      "The VEGFA-positive M2d-like macrophage state and relative changes were identified in mouse tumors."
+    ],
+    [
+      "Vascular",
+      "CD31 staining quantified vessels in human tissue; it did not define human endothelial single-cell states."
+    ],
+    [
+      "Epi",
+      "Tumor-derived TGM2 and CCL2 mechanisms were studied in vitro and in mice."
+    ]
+  ],
+  "data": [
+    [
+      "Publisher full text (online article)",
+      "https://www.nature.com/articles/s41419-026-09459-6"
+    ]
+  ]
+};
