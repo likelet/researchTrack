@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="虚拟空间转录组文献图谱与 H&amp;E + bulk RNA-seq 预测空间表达的结直肠癌研究设计。">
+<title data-en="Virtual Spatial Transcriptomics | Research Track">虚拟空间转录组 | Research Track</title>
+<link rel="stylesheet" href="../assets/site.css?v=2">
+<link rel="stylesheet" href="atlas.css?v=1"></head>
+<body><header><nav><a href="../index.html" data-en="Research Track · Literature Atlas" data-locale>Research Track · 文献图谱</a></nav></header>
+<main><section class="vshero"><div><span class="eyebrow">08 / TOPIC</span><h1 data-en="Virtual Spatial Transcriptomics">虚拟空间转录组</h1><p data-en="Compare how H&amp;E, bulk RNA-seq and measured spatial assays inform predicted expression, and how to test whether bulk improves patient-specific localization.">整理如何从 H&amp;E、bulk RNA-seq 和实测空转推断空间表达，以及如何检验 bulk 能否提供病例特异的定位信息。</p></div>
+<div class="vsflow"><div><b>01</b><span data-en="H&amp;E: tissue structure and coordinates">H&amp;E：组织结构与坐标</span></div><div><b>02</b><span data-en="Bulk: case-level expression constraint">Bulk：病例级表达约束</span></div><div><b>03</b><span data-en="Measured ST: independent spatial validation">实测空转：独立空间验证</span></div></div>
+</section><aside class="vsguide" data-en="Bulk can serve as a training label, a downstream comparator, or an inference input. These roles are not interchangeable. A virtual map is not an observed spatial assay.">Bulk 可以是训练标签、下游比较对象，也可以是推断输入。这三个角色不能混用。预测地图不是实测空间转录组。</aside>
+<h2 class="vsh" data-en="Selected research timeline">核心文献时间轴</h2>
+<div class="vsfilters">
+<label><span data-en="Technical route">技术路线</span><select id="kind"></select></label>
+<label><span data-en="Evidence focus">验证重点</span><select id="level"></select></label>
+<label><span data-en="Search papers">查找论文</span><input id="q" type="search" autocomplete="off"></label>
+<span id="count" aria-live="polite"></span>
+</div>
+<p class="vshint" data-en="Scroll horizontally to see all periods. Dates are first online publication dates.">横向滚动查看全部年份。日期采用首次在线发表。</p>
+<div class="vsboard" id="timeline" tabindex="0" aria-label="Timeline"></div>
+<noscript>启用 JavaScript 查看交互时间轴。 Enable JavaScript to browse the timeline.</noscript>
+<section class="vsproposal" aria-labelledby="proposal"><h2 id="proposal" data-en="Proposed study · colorectal cancer">建议研究设计 · 结直肠癌</h2><p data-en="Research question: with similar bulk immune signal, can we tell whether CD8 cells enter tumor nests or remain at the invasive front? This is a proposed design, not a published result.">研究问题：bulk 免疫信号相近时，能否判断 CD8 细胞进入肿瘤巢，还是停在浸润前沿？这是建议设计，尚不是研究结果。</p><div class="vssteps"><article><span class="eyebrow">01 / DESIGN</span><h3 data-en="Audit tissue matching">先核对取材</h3><p data-en="Count same-block, same-lesion different-block, and patient-only matches separately. Use H&amp;E, independently measured bulk RNA and measured spatial transcriptomics as development and validation anchors, with section and region provenance. Never use aggregated test spatial counts as input bulk.">分别统计同一蜡块、同一病灶不同块和仅患者相同的配对。建模和验证使用 H&amp;E、独立实测 bulk 与实测空转的匹配病例，记录区域与切片关系。不能把测试空转加总作为模型输入的 bulk。</p></article><article><span class="eyebrow">02 / DESIGN</span><h3 data-en="Prespecify a spatial endpoint">预定义一个空间终点</h3><p data-en="Start with regions: H&amp;E identifies tumor nests, stroma and invasive front, while bulk constrains case-level expression. For slides with an evaluable invasive front, prespecify the intratumoral-to-front CD8 density ratio, report both densities, and check with independent CD8 staining. Protein staining validates a spatial cell readout, not the entire transcriptome.">先做区域级预测：H&amp;E 提供肿瘤巢、间质和浸润前沿；bulk 提供病例级表达约束。可在有可判读前沿的切片上预定义肿瘤巢内与浸润前沿 CD8 密度之比，报告两区独立密度，并用独立 CD8 染色复核。CD8 蛋白验证的是细胞空间读数，不是全转录组真值。</p></article><article><span class="eyebrow">03 / DESIGN</span><h3 data-en="Isolate the contribution of bulk RNA">拆开检验 bulk 的增益</h3><p data-en="Hold out patients and a center where feasible. On the same blinded test set, compare H&amp;E only, H&amp;E plus the patient's measured bulk, and H&amp;E plus mismatched bulk (preferably permuted within center and subtype). Summarize localization errors and compartment differences per patient; better slide-average fit does not mean better localization.">按患者留出，有条件时留一中心；在同一盲测集比较 H&amp;E-only、H&amp;E＋本人实测 bulk 和 H&amp;E＋错配 bulk（优先同中心、同亚型置换）。按患者汇总区域定位误差和区室差异；全片平均拟合更好，不等于位置预测更准。</p></article></div></section><p><a class="btn" href="../virtual-staining/index.html" data-locale data-en="Related atlas: virtual staining">相关专题：肿瘤病理虚拟染色</a></p></main>
+<footer data-en="Selected peer-reviewed studies and a proposed research design. Predicted expression is not an observed assay.">精选同行评议研究与建议设计。预测表达不替代实测数据。</footer>
+<dialog id="paper" aria-labelledby="paper-title"><div class="vsdialog">
+<div class="vsdialogtop"><span class="eyebrow" id="paper-meta"></span><form method="dialog"><button class="vsclose" data-en="Close" autofocus>关闭</button></form></div>
+<h2 id="paper-title"></h2><p id="paper-author"></p>
+<dl id="paper-details"></dl><a id="paper-doi" class="btn primary" target="_blank" rel="noopener" data-en="Read original paper">查看原文</a>
+</div></dialog>
+<script src="../assets/language.js?v=1"></script><script src="../assets/project-pages.js?v=1"></script>
+<script src="studies.js?v=1"></script><script src="atlas.js?v=1"></script>
+</body></html>
