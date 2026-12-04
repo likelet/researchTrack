@@ -48,6 +48,7 @@
       [word("输入、目标与参照","Input, target and reference"), d.method],
       [word("验证重点","Evidence focus"), labels[p.level]],
       [word("关键发现","Key finding"), d.finding],
+      [word("研究意义","Why it matters"), d.significance],
       [word("证据边界","Evidence limit"), d.limit]
     ].flatMap(([k,v]) => [element("dt", k), element("dd", v)]));
     $("paper-doi").href = "https://doi.org/" + p.doi;
