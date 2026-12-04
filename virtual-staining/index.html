@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="肿瘤病理虚拟染色核心文献图谱：虚拟 H&E、IHC、多重蛋白图谱，以及病理判读和质量控制证据。">
+<title data-en="Virtual Staining in Cancer Pathology | Research Track">肿瘤病理虚拟染色 | Research Track</title>
+<link rel="stylesheet" href="../assets/site.css?v=2">
+<link rel="stylesheet" href="atlas.css?v=1">
+</head>
+<body><header><nav><a href="../index.html" data-locale data-en="Research Track · Literature Atlas">Research Track · 文献图谱</a></nav></header>
+<main class="vsmain">
+<section class="vshero">
+<div><span class="eyebrow">07 / RESEARCH TRACK</span>
+<h1 data-en="Virtual Staining in Cancer Pathology">肿瘤病理虚拟染色</h1>
+<p data-en="A research timeline from label-free virtual H&E to spatial protein maps. Open a study to see who led it, what was tested and where the evidence stops.">从无标记虚拟 H&E 到空间蛋白图谱。点击论文查看牵头课题组、验证设计、核心发现和局限。</p></div>
+<div class="vsflow" aria-label="Overview"><div><b>01</b><span data-en="Unstained tissue → H&E">无染色组织 → H&amp;E</span></div><div><b>02</b><span data-en="H&E → IHC or multiplex maps">H&amp;E → IHC 或多重蛋白图</span></div><div><b>03</b><span data-en="Check artifacts and reader agreement">检查伪影与阅片一致性</span></div></div>
+</section>
+<aside class="vsguide" data-en="Read the evidence separately: visual similarity, agreement with measured stains, and diagnostic reader performance are different endpoints. Virtual protein predictions are not direct measurements.">读图时分开看：视觉相似、与实染一致、病理判读表现，是三个不同终点。虚拟蛋白预测不等于直接测量。</aside>
+<h2 class="vsh" data-en="Selected research timeline">核心文献时间轴</h2>
+<div class="vsfilters">
+<label><span data-en="Technical route">技术路线</span><select id="kind"></select></label>
+<label><span data-en="Evidence focus">验证重点</span><select id="level"></select></label>
+<label><span data-en="Search papers">查找论文</span><input id="q" type="search" autocomplete="off"></label>
+<span id="count" aria-live="polite"></span>
+</div>
+<p class="vshint" data-en="Scroll horizontally to see all periods. Dates are first online publication dates.">横向滚动查看全部年份。日期采用首次在线发表。</p>
+<div class="vsboard" id="timeline" tabindex="0" aria-label="Timeline"></div>
+<noscript>启用 JavaScript 查看交互时间轴。 Enable JavaScript to browse the timeline.</noscript>
+</main>
+<footer data-en="Selected peer-reviewed studies. For evidence review, not a replacement for standard pathology tests.">精选同行评议研究。用于科研阅读，不替代标准病理检测。</footer>
+<dialog id="paper" aria-labelledby="paper-title"><div class="vsdialog">
+<div class="vsdialogtop"><span class="eyebrow" id="paper-meta"></span><form method="dialog"><button class="vsclose" data-en="Close" autofocus>关闭</button></form></div>
+<h2 id="paper-title"></h2><p id="paper-author"></p>
+<dl id="paper-details"></dl><a id="paper-doi" class="btn primary" target="_blank" rel="noopener" data-en="Read original paper">查看原文</a>
+</div></dialog>
+<script src="../assets/language.js?v=1"></script><script src="../assets/project-pages.js?v=1"></script>
+<script src="studies.js?v=1"></script><script src="atlas.js?v=1"></script>
+</body></html>
